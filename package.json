@@ -1,0 +1,51 @@
+{
+  "name": "create-tech-assignment",
+  "version": "1.0.0",
+  "description": "FSD + Clean Architecture 기반 기술과제용 보일러플레이트 생성기",
+  "type": "module",
+  "bin": {
+    "create-tech-assignment": "./bin/index.js"
+  },
+  "files": [
+    "bin",
+    "dist",
+    "templates"
+  ],
+  "scripts": {
+    "dev": "tsup --watch",
+    "build": "tsup",
+    "start": "node bin/index.js",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [
+    "cli",
+    "boilerplate",
+    "fsd",
+    "clean-architecture",
+    "nextjs",
+    "react",
+    "vite",
+    "nx"
+  ],
+  "author": "seonyeong",
+  "license": "MIT",
+  "dependencies": {
+    "@inquirer/prompts": "^7.2.1",
+    "chalk": "^5.4.1",
+    "commander": "^13.0.0",
+    "ejs": "^3.1.10",
+    "fs-extra": "^11.2.0",
+    "globby": "^14.0.2",
+    "ora": "^8.1.1"
+  },
+  "devDependencies": {
+    "@types/ejs": "^3.1.5",
+    "@types/fs-extra": "^11.0.4",
+    "@types/node": "^22.10.5",
+    "tsup": "^8.3.5",
+    "typescript": "^5.7.3"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

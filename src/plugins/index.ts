@@ -1,0 +1,11 @@
+export { setupAxios } from './axios.js';
+export { setupZustand } from './zustand.js';
+export { setupTailwind } from './tailwind.js';
+export { setupTanStackQuery } from './tanstackQuery.js';
+export { setupEslintPrettier } from './eslintPrettier.js';
+export { setupHuskyLintStaged } from './huskyLintStaged.js';
+export { setupVitest } from './vitest.js';
+export { setupShadcnRadix } from './shadcnRadix.js';
+export { setupClaudeConfig } from './claudeConfig.js';
+export { addRootScripts } from './rootScripts.js';
+export { VERSIONS } from './versions.js';
